@@ -17,6 +17,6 @@ Next, verify the directory you want to have any imported Mod Pack ZIP Archives t
 
 ***
 
-Up next, we'll cover [importing your first Mod Pack]()!
+Up next, we'll cover [importing your first Mod Pack](https://github.com/Relink-Mod-Manager/Relink-Mod-Manager/wiki/Mod-Importing)!
 
 For **Mod Authors**, we also have steps on [creating your first Mod Pack to distribute]().
