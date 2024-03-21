@@ -1,0 +1,22 @@
+Like any new piece of software, the Relink Mod Manager has its own learning curve. However, it is designed to be straight forward and easy for all to use.
+
+When you first launch it, you will be presented with a **First Time Setup** prompt.
+![image](https://github.com/Relink-Mod-Manager/Relink-Mod-Manager/assets/6924950/ebcbb2b5-c18e-4f27-817b-7c95f65ce076)
+
+Following the on-screen instructions is all you need to do for completing this.
+
+1. Click the **Select Game Location** button.
+2. Locate your game installation and pick the `granblue_fantasy_relink.exe` file.
+
+![image](https://github.com/Relink-Mod-Manager/Relink-Mod-Manager/assets/6924950/fbe26dae-866b-4c1d-adfd-eee69863c725)
+
+Next, verify the directory you want to have any imported Mod Pack ZIP Archives to be stored in. Mods will be _copied_ into this directory for future use during Mod configuration and installation. Once a Mod has been imported you are free to delete the original Mod Pack from your machine if you wish.
+
+> [!TIP]
+> Both of these settings may be changed later on in the **Settings** menu (found under **File** in the top left). So don't worry if you need to change them later on.
+
+***
+
+Up next, we'll cover [importing your first Mod Pack]()!
+
+For **Mod Authors**, we also have steps on [creating your first Mod Pack to distribute]().
