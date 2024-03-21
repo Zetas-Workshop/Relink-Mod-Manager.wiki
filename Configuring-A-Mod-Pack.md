@@ -1,13 +1,13 @@
 Once you have a Mod Pack imported, you'll want to change its settings and most importantly, enable it for installation.
 
-Continuing from the last page on Mod Importing where we're using **Mute Sierokarte and Parrot** as our example Mod, let's look at the **Mod Details** panel.
+Continuing from the last page on [Mod Importing](https://github.com/Relink-Mod-Manager/Relink-Mod-Manager/wiki/Mod-Importing) where we're using **Mute Sierokarte and Parrot** as our example Mod, let's look at the **Mod Details** panel.
 
 The top center of the panel puts the **Mod Name** on full display, with the author of the mod just below it. The right side shows the **Mod Version** number, and if the **Mod Author** includes it, a button to visit the website the Mod came from.
 
-Below that, there are three main tabs of importance. **Settings**, **Conflicts**, and **Metadata**. Additional tabs may appear under certain circumstances such as **Description** which will display if a Mod contains a very long or multiline description about what it is.
+Below that, there are three main tabs of importance. [**Settings**](#Settings), [**Conflicts**](#Conflictd), and [**Metadata**](#Metadata). Additional tabs may appear under certain circumstances such as **Description** which will display if a Mod contains a very long or multiline description about what it is.
 
 ## Settings
-The first line of the Settings tab is often a description of what the Mod is. Below that however is what we're more interested in, the actual settings of the Mod itself.
+The first line of the **Settings** tab is often a description of what the Mod is. Below that however is what we're more interested in, the actual settings of the Mod itself.
 
 First up, we have the `Enabled` checkbox. This works as you might guess, if you check the box the Mod will become enabled and will be installed when **Install Mods** is clicked. If it's unchecked, the Mod is disabled and it's almost as if it wasn't there!
 
@@ -48,7 +48,7 @@ Manually solving an error here is not as scary as it might first sound. Dependin
 5. Allow the process to finish and then your game is back to normal!
 
 ## Conflicts
-Within the Conflicts tab, you won't find much initially. In many cases you will be using Mod Packs that don't change the same files as each other. But every now and then you'll come across two Mods that you want to use and they happen to replace one or more the same files. When you come across these situations the most ideal outcome is that each Mod provides you with options to turn on or off a feature that results in it replacing the same file as another Mod. But that won't always be the case due to what the purpose of a Mod is.
+Within the **Conflicts** tab, you won't find much initially. In many cases you will be using Mod Packs that don't change the same files as each other. But every now and then you'll come across two Mods that you want to use and they happen to replace one or more the same files. When you come across these situations the most ideal outcome is that each Mod provides you with options to turn on or off a feature that results in it replacing the same file as another Mod. But that won't always be the case due to what the purpose of a Mod is.
 
 When there are active **Mod Conflicts**, each Mod with a Conflict will be **colored Yellow** in the **Imported Mods** list to help clearly identify which Mods need their Conflicts resolved.
 
@@ -64,7 +64,7 @@ Resolving these comes down to changing the **Mod Priority** which the Conflicts 
 
 
 ## Metadata
-When viewing the Metadata tab, we get the chance to see where the Mod Pack has been stored on the machine in addition to exactly how the Mod Pack is setup and the files included in it. This can be a great way to see and understand what files each option is changing under the hood and for **Mod Authors**, the ability to help debug potential issues with their Mod Packs.
+When viewing the **Metadata** tab, we get the chance to see where the Mod Pack has been stored on the machine in addition to exactly how the Mod Pack is setup and the files included in it. This can be a great way to see and understand what files each option is changing under the hood and for **Mod Authors**, the ability to help debug potential issues with their Mod Packs.
 
 ![image](https://github.com/Relink-Mod-Manager/Relink-Mod-Manager/assets/6924950/026761a4-2e02-4c3d-97df-bf51fd12b5d4)
 
