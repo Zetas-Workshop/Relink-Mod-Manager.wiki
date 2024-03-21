@@ -25,4 +25,4 @@ Download a Mod Pack if you don't already have one to use. We recommend checking 
 
 ![image](https://github.com/Relink-Mod-Manager/Relink-Mod-Manager/assets/6924950/b750e2f5-b81c-4937-977f-04e4c53a29e0)
 
-You've successfully imported your first Mod and are now ready to [begin configuring it in the next step of the guide]()!
+You've successfully imported your first Mod and are now ready to [begin configuring it in the next step of the guide](https://github.com/Relink-Mod-Manager/Relink-Mod-Manager/wiki/Configuring-A-Mod-Pack)!
