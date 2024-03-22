@@ -1,4 +1,4 @@
-Like any new piece of software, the Relink Mod Manager has its own learning curve. However, it is designed to be straight forward and easy for all to use.
+Like any new piece of software, the **Relink Mod Manager** has its own learning curve. However, it is designed to be straight forward and easy for all to use.
 
 When you first launch it, you will be presented with a **First Time Setup** prompt.
 ![image](https://github.com/Relink-Mod-Manager/Relink-Mod-Manager/assets/6924950/ebcbb2b5-c18e-4f27-817b-7c95f65ce076)
@@ -19,4 +19,4 @@ Next, verify the directory you want to have any imported Mod Pack ZIP Archives t
 
 Up next, we'll cover [importing your first Mod Pack](https://github.com/Relink-Mod-Manager/Relink-Mod-Manager/wiki/Mod-Importing)!
 
-For **Mod Authors**, we also have steps on [creating your first Mod Pack to distribute]().
+For **Mod Authors**, we also have steps on [creating your first Mod Pack to distribute](https://github.com/Relink-Mod-Manager/Relink-Mod-Manager/wiki/Create-Mod-Pack).
