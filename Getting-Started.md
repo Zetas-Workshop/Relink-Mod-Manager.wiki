@@ -5,12 +5,16 @@ When you first launch it, you will be presented with a **First Time Setup** prom
 
 Following the on-screen instructions is all you need to do for completing this.
 
+## Game Executable Path
+
 1. Click the **Select Game Location** button.
 2. Locate your game installation and pick the `granblue_fantasy_relink.exe` file.
 
 ![image](https://github.com/Relink-Mod-Manager/Relink-Mod-Manager/assets/6924950/fbe26dae-866b-4c1d-adfd-eee69863c725)
 
-Next, verify the directory you want to have any imported Mod Pack ZIP Archives to be stored in. Mods will be _copied_ into this directory for future use during Mod configuration and installation. Once a Mod has been imported you are free to delete the original Mod Pack from your machine if you wish.
+## Mod Archive Storage
+
+Next, verify the **Mod Archive Storage** directory you want to have any imported Mod Pack ZIP Archives to be stored in. Mods will be _copied_ into this directory for future use during Mod configuration and installation. Once a Mod has been imported you are free to delete the original Mod Pack from your machine if you wish.
 
 > [!TIP]
 > Both of these settings may be changed later on in the **Settings** menu (found under **File** in the top left). So don't worry if you need to change them later on.
