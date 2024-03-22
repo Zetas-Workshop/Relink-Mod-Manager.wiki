@@ -15,6 +15,8 @@ Welcome to the Relink-Mod-Manager wiki!
     - [Preview Effective Changes Before Installing Mods](https://github.com/Relink-Mod-Manager/Relink-Mod-Manager/wiki/Install-and-Uninstall-Mods#Previewing-Effective-Changes)
   - [Uninstalling Mods](https://github.com/Relink-Mod-Manager/Relink-Mod-Manager/wiki/Install-and-Uninstall-Mods#Uninstalling)
     - All Mods are uninstalled regardless of what is Enabled in the Mod Manager.
+    - Check this page to find out what happens if you forgot to uninstall your Mods before a game update.
+      - Hint: It'll be just fine as long as you **follow the directions** on the page.
 - [Creating A New Mod Pack](https://github.com/Relink-Mod-Manager/Relink-Mod-Manager/wiki/Create-Mod-Pack)
   - [Edit An Existing Mod Pack](https://github.com/Relink-Mod-Manager/Relink-Mod-Manager/wiki/Edit-Mod-Pack)
 - [Converting A Mod Pack From Another Mod Manager To Relink Mod Manager](https://github.com/Relink-Mod-Manager/Relink-Mod-Manager/wiki/Converting-Mod-Pack-To-Relink-Mod-Manager-Format)
