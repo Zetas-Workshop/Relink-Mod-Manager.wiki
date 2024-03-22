@@ -12,6 +12,8 @@ After clicking the button, wait for the confirmation dialog to let you know you'
 
 Any Mods that you **Enabled** in the **Imported Mods** list will have been installed to your game. Any that were **Disabled** will not have been installed.
 
+To launch the game with Mods active, you simply need to launch through Steam like normal. There is no option or need to launch the game through **Relink Mod Manager**. Mods that were installed will always be active until you uninstall them.
+
 ## Uninstalling
 Similar to installing Mods, uninstalling is just as simple!
 
