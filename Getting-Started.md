@@ -19,6 +19,11 @@ Next, verify the **Mod Archive Storage** directory you want to have any imported
 > [!TIP]
 > Both of these settings may be changed later on in the **Settings** menu (found under **File** in the top left). So don't worry if you need to change them later on.
 
+## Interface Overview
+Below is a highlight of the interface layout in Relink Mod Manager to help understand what regions specific terms throughout the documentation are referencing.
+
+![image](https://github.com/Relink-Mod-Manager/Relink-Mod-Manager/assets/6924950/dc560bfc-6eb2-42ca-8673-214d4afb359c)
+
 ***
 
 Up next, we'll cover [importing your first Mod Pack](https://github.com/Relink-Mod-Manager/Relink-Mod-Manager/wiki/Mod-Importing)!
