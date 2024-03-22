@@ -17,10 +17,13 @@ The second method however, tries to be a bit smarter about what goes on. If you 
 
 For performing the in-place update, we want to focus on Option 2, **Overwrite Existing**. Once this is clicked, the currently Imported Mod with the matching file name will be replaced by the new Mod. Your Mod's Enabled status and Priority will be preserved along with any [configuration options](https://github.com/Relink-Mod-Manager/Relink-Mod-Manager/wiki/Configuring-A-Mod-Pack) that have kept the same **Group Order**, **Group Name**, **Option Order**, and **Option Name**. For most cases these will not have changed and the update process will end up fully preserving all of your configuration choices! Should they not all line up, the ones that don't match will be set to the defaults specified in the new Mod Pack.
 
+> [!NOTE]
+> As version numbers are not specifically checked and required to increment, this means you are actually able to use this process for downgrading an existing Mod as well. Or of course just re-importing the same version.
+
 If you select the **Import As New Mod** option, instead of updating your existing Mod, an entirely new entry will be created and the Mod will be imported with a slightly modified ZIP Archive file name - a number will be appended and incremented if necessary.
 
 The **Skip Mod Import** option will effectively cancel the import process for the Mods listed in the dialog.
 
 > [!IMPORTANT]
-> The action selected in this dialog is applied to ALL Mods shown in it, not just specific ones.
+> The action selected in this dialog is applied to **ALL Mods** shown in it, not just specific ones.
 
