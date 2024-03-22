@@ -12,7 +12,8 @@ After clicking the button, wait for the confirmation dialog to let you know you'
 
 Any Mods that you **Enabled** in the **Imported Mods** list will have been installed to your game. Any that were **Disabled** will not have been installed.
 
-To launch the game with Mods active, you simply need to launch through Steam like normal. There is no option or need to launch the game through **Relink Mod Manager**. Mods that were installed will always be active until you uninstall them.
+> [!IMPORTANT]
+> To launch the game with Mods active, you simply need to launch through **Steam** like normal. There is no option or need to launch the game through **Relink Mod Manager**. Mods that were installed will always be active until you uninstall them.
 
 ## Uninstalling
 Similar to installing Mods, uninstalling is just as simple!
@@ -22,6 +23,11 @@ Click the **Uninstall All Mods** button at the top of the program and wait for t
 ![image](https://github.com/Relink-Mod-Manager/Relink-Mod-Manager/assets/6924950/605401f9-c2f4-45fa-9e95-92526481cb5b)
 
 As the button suggests, this will uninstall _all_ Mods that were installed, it does not care about which Mods in your Imported Mods list are enabled or disabled.
+
+> [!IMPORTANT]
+> Uninstalling Mods prior to a game update is always a good idea. However, it is not _required_. If you decide to not uninstall Mods prior to updating your game, or you just forgot to, don't worry! Open up the **Relink Mod Manager** after the game update is complete and click **Install Mods** once again.
+>
+> You'll be given an error message stating you have Mods registered as installed but they don't appear to be. Click the **I Restored My Files** button as instructed by the dialog. Afterwards, attempt to install your Mods once again and it'll work!
 
 ## Previewing Effective Changes
 Before you go through with installing any Mods, you may wish to see what exactly your current [configurations](https://github.com/Relink-Mod-Manager/Relink-Mod-Manager/wiki/Configuring-A-Mod-Pack) will do to your game install. The **Effective Changes** button solves that.
