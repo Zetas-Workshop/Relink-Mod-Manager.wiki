@@ -11,7 +11,7 @@ The first thing you'll want to do is setup a nice workspace directory for these 
 
 In WinRAR for example that would be `Extract To "<name>"` when right clicking the ZIP file in Explorer.
 
-![image](https://github.com/Relink-Mod-Manager/Relink-Mod-Manager/assets/6924950/e7962e78-c3a9-4e3d-8d05-87b07074b19e)
+![image](https://github.com/Zetas-Workshop/Relink-Mod-Manager/assets/6924950/e7962e78-c3a9-4e3d-8d05-87b07074b19e)
 
 ## Opening Mod Pack For Editing
 Next, all you have to do is actually open the extracted Mod Pack in **Relink Mod Manager**
@@ -23,6 +23,6 @@ Next, all you have to do is actually open the extracted Mod Pack in **Relink Mod
 
 The Mod Pack will now be opened for editing!
 
-To make changes, it works identical to the steps you performed while [creating a Mod Pack](https://github.com/Relink-Mod-Manager/Relink-Mod-Manager/wiki/Create-Mod-Pack). It's the same familiar UI and features.
+To make changes, it works identical to the steps you performed while [creating a Mod Pack](https://github.com/Zetas-Workshop/Relink-Mod-Manager/wiki/Create-Mod-Pack). It's the same familiar UI and features.
 
 Once you're done, just like before, click **Save Mod Pack** and give it a name/overwrite the original ZIP Archive you extracted.
