@@ -8,6 +8,7 @@ Welcome to the Relink-Mod-Manager wiki!
   - [Removing Mods](https://github.com/Relink-Mod-Manager/Relink-Mod-Manager/wiki/Mod-Removal)
   - [Updating Mods](https://github.com/Relink-Mod-Manager/Relink-Mod-Manager/wiki/Mod-Updating)
   - [Configuring A Mod Pack](https://github.com/Relink-Mod-Manager/Relink-Mod-Manager/wiki/Configuring-A-Mod-Pack)
+    - Seeing [Volatile Mods](https://github.com/Relink-Mod-Manager/Relink-Mod-Manager/wiki/Configuring-A-Mod-Pack#volatile-mods) can sound scary but they really aren't, and they're explained in detail as well.
     - Learning how to sort out [Conflicting Mods](https://github.com/Relink-Mod-Manager/Relink-Mod-Manager/wiki/Configuring-A-Mod-Pack#Conflicts) is also covered in here.
   - [Installing Mods](https://github.com/Relink-Mod-Manager/Relink-Mod-Manager/wiki/Install-and-Uninstall-Mods#Installing)
     - Imported Mods are Installed into the Game only if they're Enabled in the Mod Manager.
