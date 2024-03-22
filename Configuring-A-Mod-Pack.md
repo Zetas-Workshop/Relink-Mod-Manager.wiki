@@ -25,7 +25,7 @@ Just to the right of that we see `Priority`. This numeric setting controls the o
 ![image](https://github.com/Relink-Mod-Manager/Relink-Mod-Manager/assets/6924950/a0f8ab86-29f0-4905-afd8-1bedf2e7cc20)
 
 > [!NOTE]
-> Jump to our section on [dealing with Mod Conflicts]() if you need to sort those out.
+> Jump to our section on [dealing with Mod Conflicts](#Conflicts) if you need to sort those out.
 
 Now, if we look a bit further down we'll see the section unique to each Mod Pack. If a Mod supports options, such as toggling a feature on or off, using an alternate appearance/variant, etc. this is where they will appear. The exact formatting of this section is up to the **Mod Author** to decide when they're creating their Mod Pack to distribute.
 
