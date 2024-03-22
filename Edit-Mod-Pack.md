@@ -16,8 +16,8 @@ In WinRAR for example that would be `Extract To "<name>"` when right clicking th
 ## Opening Mod Pack For Editing
 Next, all you have to do is actually open the extracted Mod Pack in **Relink Mod Manager**
 
-1. Click File in the top left.
-2. Select Edit Mod Pack.
+1. Click **File** in the top left.
+2. Select **Edit Mod Pack**.
 3. Navigate into the folder created for the extraction.
 4. Select the `ModConfig.json` file.
 
