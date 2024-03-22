@@ -9,7 +9,7 @@
 Like any new piece of software, the **Relink Mod Manager** has its own learning curve. However, it is designed to be straight forward and easy for all to use.
 
 When you first launch it, you will be presented with a **First Time Setup** prompt.
-![image](https://github.com/Relink-Mod-Manager/Relink-Mod-Manager/assets/6924950/ebcbb2b5-c18e-4f27-817b-7c95f65ce076)
+![image](https://github.com/Zetas-Workshop/Relink-Mod-Manager/assets/6924950/ebcbb2b5-c18e-4f27-817b-7c95f65ce076)
 
 Following the on-screen instructions is all you need to do for completing this.
 
@@ -18,7 +18,7 @@ Following the on-screen instructions is all you need to do for completing this.
 1. Click the **Select Game Location** button.
 2. Locate your game installation and pick the `granblue_fantasy_relink.exe` file.
 
-![image](https://github.com/Relink-Mod-Manager/Relink-Mod-Manager/assets/6924950/fbe26dae-866b-4c1d-adfd-eee69863c725)
+![image](https://github.com/Zetas-Workshop/Relink-Mod-Manager/assets/6924950/fbe26dae-866b-4c1d-adfd-eee69863c725)
 
 ## Mod Archive Storage
 
@@ -30,10 +30,10 @@ Next, verify the **Mod Archive Storage** directory you want to have any imported
 ## Interface Overview
 Below is a highlight of the interface layout in Relink Mod Manager to help understand what regions specific terms throughout the documentation are referencing.
 
-![image](https://github.com/Relink-Mod-Manager/Relink-Mod-Manager/assets/6924950/dc560bfc-6eb2-42ca-8673-214d4afb359c)
+![image](https://github.com/Zetas-Workshop/Relink-Mod-Manager/assets/6924950/dc560bfc-6eb2-42ca-8673-214d4afb359c)
 
 ***
 
-Up next, we'll cover [importing your first Mod Pack](https://github.com/Relink-Mod-Manager/Relink-Mod-Manager/wiki/Mod-Importing)!
+Up next, we'll cover [importing your first Mod Pack](https://github.com/Zetas-Workshop/Relink-Mod-Manager/wiki/Mod-Importing)!
 
-For **Mod Authors**, we also have steps on [creating your first Mod Pack to distribute](https://github.com/Relink-Mod-Manager/Relink-Mod-Manager/wiki/Create-Mod-Pack).
+For **Mod Authors**, we also have steps on [creating your first Mod Pack to distribute](https://github.com/Zetas-Workshop/Relink-Mod-Manager/wiki/Create-Mod-Pack).
