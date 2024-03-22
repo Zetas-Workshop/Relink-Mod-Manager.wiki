@@ -6,14 +6,14 @@
   - [Guided Tutorial Example](#Guided-Tutorial-Example)
 
 ## Intro
-This process is mostly straight forward, however it does expect you to have knowledge on [creating a Mod Pack](https://github.com/Relink-Mod-Manager/Relink-Mod-Manager/wiki/Create-Mod-Pack) prior to following it. The process will ultimately lead into the same steps, just the initial setup of your own original mod and converting an existing one is a bit different.
+This process is mostly straight forward, however it does expect you to have knowledge on [creating a Mod Pack](https://github.com/Zetas-Workshop/Relink-Mod-Manager/wiki/Create-Mod-Pack) prior to following it. The process will ultimately lead into the same steps, just the initial setup of your own original mod and converting an existing one is a bit different.
 
 ## Prepare Original Mod Pack
 Setup a clean workspace directory for where you will perform your Mod Pack changes. The easiest way of performing that is taking your original Mod Pack that you want to convert, and extract it's contents to a new sub-folder based on the existing file name.
 
 In WinRAR for example that would be `Extract To "<name>"` when right clicking the ZIP file in Explorer.
 
-![image](https://github.com/Relink-Mod-Manager/Relink-Mod-Manager/assets/6924950/29b32d1c-b781-43b5-a1c1-2e7d80f9066b)
+![image](https://github.com/Zetas-Workshop/Relink-Mod-Manager/assets/6924950/29b32d1c-b781-43b5-a1c1-2e7d80f9066b)
 
 ## Creating A New Mod Pack
 Now that the original Mod Pack files are extracted, it's time to begin creating a new, Relink Mod Manager, compatible Mod Pack.
@@ -24,9 +24,9 @@ Now that the original Mod Pack files are extracted, it's time to begin creating 
 4. Fill in the Mod Metadata as accurately as possible to the original Mod Pack.
    - Crediting the original **Mod Author** instead of yourself, if you did not make the original, is a great idea!
 4. Select the root folder of the original Mod Pack
-   - For example, if the Mod Pack had the folder structure `MyMod/GBFR/data/UI/...` you would want to select the `GBFR` folder during the **Set Directory** stage of [creating a mod pack](https://github.com/Relink-Mod-Manager/Relink-Mod-Manager/wiki/Create-Mod-Pack#selecting-files-in-mod-pack).
+   - For example, if the Mod Pack had the folder structure `MyMod/GBFR/data/UI/...` you would want to select the `GBFR` folder during the **Set Directory** stage of [creating a mod pack](https://github.com/Zetas-Workshop/Relink-Mod-Manager/wiki/Create-Mod-Pack#selecting-files-in-mod-pack).
 5. The rest of the creation steps for standard Mod Pack creation can be followed to the end to finish the conversion process.
-   - When adding [**Mod File Bindings**](https://github.com/Relink-Mod-Manager/Relink-Mod-Manager/wiki/Create-Mod-Pack#adding-bindings) to a **Mod Option**, it may be easiest to use the **Add All Unreferenced Files As New Bindings** button if the original Mod had no configuration options for the user to change.
+   - When adding [**Mod File Bindings**](https://github.com/Zetas-Workshop/Relink-Mod-Manager/wiki/Create-Mod-Pack#adding-bindings) to a **Mod Option**, it may be easiest to use the **Add All Unreferenced Files As New Bindings** button if the original Mod had no configuration options for the user to change.
 
 ### Guided Tutorial Example
 Below will be the steps taken for converting the **Reloaded II Mod Manager** Mod Pack of [**Mute Sierokarte and Parrot**](https://www.nexusmods.com/granbluefantasyrelink/mods/52) into a **Relink Mod Manager** Mod Pack version. Download a copy of the Mod and follow along!
