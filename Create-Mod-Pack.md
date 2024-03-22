@@ -41,14 +41,14 @@ Modding Workspace/MuteParrot/data/sound/Japanese/vo_np0200_m.bnk
 
 With the above example, we would want to select the `MuteParrot` folder when using **Set Directory**.
 
-![image](https://github.com/Relink-Mod-Manager/Relink-Mod-Manager/assets/6924950/0c75d0c4-de5a-44b5-b886-722bed4b38f3)
+![image](https://github.com/Zetas-Workshop/Relink-Mod-Manager/assets/6924950/0c75d0c4-de5a-44b5-b886-722bed4b38f3)
 
 Once that is done, the box under the **Mod Files In Pack** section will list out every file in that directory and make them selectable in the future steps of this process.
 
 > [!NOTE]
 > This list is only updated when you perform **Set Directory** or **Refresh Files**. While you do not need to take any additional actions if you change the contents of a file after the list has been updated, you **MUST** use the **Refresh Files** button if you add or remove any files from the directory.
 
-![image](https://github.com/Relink-Mod-Manager/Relink-Mod-Manager/assets/6924950/31a05417-16d1-4b3a-94a4-8b19f1312a48)
+![image](https://github.com/Zetas-Workshop/Relink-Mod-Manager/assets/6924950/31a05417-16d1-4b3a-94a4-8b19f1312a48)
 
 Lastly, you have the option of checking the box for **Include Unreferenced Files In Mod Package**. What this mean is, if you want to include preview screenshots, ReadMe documents, modder resources, or anything else that **will not be installed to the game** when a Mod Option is enabled, you should check this box. Otherwise, leave it unchecked and any file you end up not using in your Mod will not be included in the file ZIP Archive.
 
@@ -60,9 +60,9 @@ To keep your **Mod Options** neatly organized, you have **Groups**. Each **Group
 
 Once you've entered a name in the **New Group Name** textbox and clicked the **Add New Group** (Green Plus) button, the **Group** will have been added to the bottom of your current list of Groups.
 
-The next step is setting the **Selection Type** in the dropdown box. You have two choices here, either **Single** (Default), or **Multi**. While in **Single** Mode, users will be presented with a dropdown box during [Mod Configuration](https://github.com/Relink-Mod-Manager/Relink-Mod-Manager/wiki/Configuring-A-Mod-Pack) and be able to only select a single option at a time from your list of **Mod Options** within this **Group**. If you use **Multi** however, users are presented with a checkbox for each **Mod Option** you provide and can enable or disable them in any combination they want.
+The next step is setting the **Selection Type** in the dropdown box. You have two choices here, either **Single** (Default), or **Multi**. While in **Single** Mode, users will be presented with a dropdown box during [Mod Configuration](https://github.com/Zetas-Workshop/Relink-Mod-Manager/wiki/Configuring-A-Mod-Pack) and be able to only select a single option at a time from your list of **Mod Options** within this **Group**. If you use **Multi** however, users are presented with a checkbox for each **Mod Option** you provide and can enable or disable them in any combination they want.
 
-![image](https://github.com/Relink-Mod-Manager/Relink-Mod-Manager/assets/6924950/a220dbcb-891b-46a3-ab41-26febdde6a55)
+![image](https://github.com/Zetas-Workshop/Relink-Mod-Manager/assets/6924950/a220dbcb-891b-46a3-ab41-26febdde6a55)
 
 Screenshot shows after a single option has already been added. You will have no options by default and must add them yourself per the [Adding Options section](#Adding-Options) below.
 
@@ -74,7 +74,7 @@ Screenshot shows after a single option has already been added. You will have no 
 > In this case, the name of the **Mod Option** and **Group Name** will not be present to users, so giving it a useful reference name is helpful. Ex: "Base Files"
 
 > [!TIP]
-> There are **Up** and **Down** arrows to the right of each **Group** and **Mod Option**. These can be used to reorder their respective items in case you added something in the wrong order or wanted to adjust your lists. They can be pretty handy when you are [editing an existing Mod Pack](https://github.com/Relink-Mod-Manager/Relink-Mod-Manager/wiki/Edit-Mod-Pack) and adding new items into it as well!
+> There are **Up** and **Down** arrows to the right of each **Group** and **Mod Option**. These can be used to reorder their respective items in case you added something in the wrong order or wanted to adjust your lists. They can be pretty handy when you are [editing an existing Mod Pack](https://github.com/Zetas-Workshop/Relink-Mod-Manager/wiki/Edit-Mod-Pack) and adding new items into it as well!
 
 ## Adding Options
 Now it's time to actually provide **Mod Options** for your **Group**. Very similar to adding a new **Group**, look to the bottom of the **Group** you want to add an Option to and enter the **Mod Option Name** into the **Add New Option** textbox then click the Add **New Option** (Green Plus) button.
@@ -94,15 +94,15 @@ In this new **Mod Option Bindings** window, you can specify an **Option Descript
 
 For this example we will use the **Add New Binding** button.
 
-![image](https://github.com/Relink-Mod-Manager/Relink-Mod-Manager/assets/6924950/d12729a7-1759-4b43-aa04-61717a98cdf8)
+![image](https://github.com/Zetas-Workshop/Relink-Mod-Manager/assets/6924950/d12729a7-1759-4b43-aa04-61717a98cdf8)
 
 After clicking the button, a single new binding will appear at the bottom of the current list and be waiting for you to configure it. Select the **Mod File Path** from the dropdown that you want this option to be bound to. This means when the option is enabled by a user, this file from the Mod Pack will be installed into the game directory (where in there is decided by the next step)
 
-![image](https://github.com/Relink-Mod-Manager/Relink-Mod-Manager/assets/6924950/00d34286-9cad-4d09-9f65-174e78d09b91)
+![image](https://github.com/Zetas-Workshop/Relink-Mod-Manager/assets/6924950/00d34286-9cad-4d09-9f65-174e78d09b91)
 
 Now you decide what **Game File** this **Mod File** is going to replace via what you decide to enter into the textbox.
 
-![image](https://github.com/Relink-Mod-Manager/Relink-Mod-Manager/assets/6924950/ef7b3ee3-2bf4-45cd-8423-2cb601b54e87)
+![image](https://github.com/Zetas-Workshop/Relink-Mod-Manager/assets/6924950/ef7b3ee3-2bf4-45cd-8423-2cb601b54e87)
 
 Every **Game File Path** should start with `data\` to have the file end up in the game's data directory. If your directory structure was setup to mirror the game file that is to be replaced, you can click on the **Copy Mod File Path Down** (Blue Down Arrow) button to copy the current value of the **Mod File Path** down to **Game File Path** textbox.
 
@@ -120,12 +120,12 @@ Once you've finished setting all of your Mod Groups, Options, and Bindings, it's
 
 2. Enter in a name for the Mod Pack (ideally using one that matches the Mod Name) and save it.
 
-![image](https://github.com/Relink-Mod-Manager/Relink-Mod-Manager/assets/6924950/3dfbc5c4-38e9-4403-ac45-5dacc5a36af0)
+![image](https://github.com/Zetas-Workshop/Relink-Mod-Manager/assets/6924950/3dfbc5c4-38e9-4403-ac45-5dacc5a36af0)
 
 3. Wait for the confirmation prompt that your Mod has been saved.
 
-![image](https://github.com/Relink-Mod-Manager/Relink-Mod-Manager/assets/6924950/7a7a9754-8cf6-4749-b60a-51a7e37ae2be)
+![image](https://github.com/Zetas-Workshop/Relink-Mod-Manager/assets/6924950/7a7a9754-8cf6-4749-b60a-51a7e37ae2be)
 
-You've now successfully created a Mod Pack that's ready for [importing](https://github.com/Relink-Mod-Manager/Relink-Mod-Manager/wiki/Mod-Importing) into the **Relink Mod Manager** and distribution to other users. If you ever need to make changes to the completed Mod Pack, you can follow along with the guide for [editing a Mod Pack](https://github.com/Relink-Mod-Manager/Relink-Mod-Manager/wiki/Edit-Mod-Pack).
+You've now successfully created a Mod Pack that's ready for [importing](https://github.com/Zetas-Workshop/Relink-Mod-Manager/wiki/Mod-Importing) into the **Relink Mod Manager** and distribution to other users. If you ever need to make changes to the completed Mod Pack, you can follow along with the guide for [editing a Mod Pack](https://github.com/Zetas-Workshop/Relink-Mod-Manager/wiki/Edit-Mod-Pack).
 
-Additionally, you can check out the guide on [converting Mod Packs](https://github.com/Relink-Mod-Manager/Relink-Mod-Manager/wiki/Converting-Mod-Pack-To-Relink-Mod-Manager-Format) for other Mod Managers over to **Relink Mod Manager** Mod Pack versions. There's even a guided tutorial to show you step by step exactly how it's done!
+Additionally, you can check out the guide on [converting Mod Packs](https://github.com/Zetas-Workshop/Relink-Mod-Manager/wiki/Converting-Mod-Pack-To-Relink-Mod-Manager-Format) for other Mod Managers over to **Relink Mod Manager** Mod Pack versions. There's even a guided tutorial to show you step by step exactly how it's done!
