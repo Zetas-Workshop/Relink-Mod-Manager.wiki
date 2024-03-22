@@ -10,19 +10,19 @@ Download a Mod Pack if you don't already have one to use. We recommend checking 
 1. Click the **Import Mod** (Green Plus) button at the bottom of the **Imported Mods** panel on the left.
    - You can also find an **Import Mods** option in the **File** menu
 
-![image](https://github.com/Relink-Mod-Manager/Relink-Mod-Manager/assets/6924950/d6cae957-7688-407b-b868-e771f9daa846)
+![image](https://github.com/Zetas-Workshop/Relink-Mod-Manager/assets/6924950/d6cae957-7688-407b-b868-e771f9daa846)
 
 2. Browse to the location of your Mod Pack ZIP Archive and select it.
    - Multiple Mod Packs can be selected at once by holding down CTRL when clicking them.
 
-![image](https://github.com/Relink-Mod-Manager/Relink-Mod-Manager/assets/6924950/f910b8e2-c687-4a94-b99d-d9092a433869)
+![image](https://github.com/Zetas-Workshop/Relink-Mod-Manager/assets/6924950/f910b8e2-c687-4a94-b99d-d9092a433869)
 
 3. After the import process is done, you will see the Mod appear on the left side **Imported Mods** panel.
 
-![image](https://github.com/Relink-Mod-Manager/Relink-Mod-Manager/assets/6924950/a814049f-21f9-4834-975d-7cdc72112d35)
+![image](https://github.com/Zetas-Workshop/Relink-Mod-Manager/assets/6924950/a814049f-21f9-4834-975d-7cdc72112d35)
 
 4. Select the imported Mod by clicking on it. This will bring up a **Mod Details** panel on the right side.
 
-![image](https://github.com/Relink-Mod-Manager/Relink-Mod-Manager/assets/6924950/b750e2f5-b81c-4937-977f-04e4c53a29e0)
+![image](https://github.com/Zetas-Workshop/Relink-Mod-Manager/assets/6924950/b750e2f5-b81c-4937-977f-04e4c53a29e0)
 
-You've successfully imported your first Mod and are now ready to [begin configuring it in the next step of the guide](https://github.com/Relink-Mod-Manager/Relink-Mod-Manager/wiki/Configuring-A-Mod-Pack)!
+You've successfully imported your first Mod and are now ready to [begin configuring it in the next step of the guide](https://github.com/Zetas-Workshop/Relink-Mod-Manager/wiki/Configuring-A-Mod-Pack)!
