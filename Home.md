@@ -14,4 +14,4 @@ Welcome to the Relink-Mod-Manager wiki!
     - All Mods are uninstalled regardless of what is Enabled in the Mod Manager.
 - [Creating A New Mod Pack](https://github.com/Relink-Mod-Manager/Relink-Mod-Manager/wiki/Create-Mod-Pack)
   - [Edit An Existing Mod Pack](https://github.com/Relink-Mod-Manager/Relink-Mod-Manager/wiki/Edit-Mod-Pack)
-- [Converting A Mod Pack From Another Mod Manager To Relink Mod Manager]()
+- [Converting A Mod Pack From Another Mod Manager To Relink Mod Manager](https://github.com/Relink-Mod-Manager/Relink-Mod-Manager/wiki/Converting-Mod-Pack-To-Relink-Mod-Manager-Format)
