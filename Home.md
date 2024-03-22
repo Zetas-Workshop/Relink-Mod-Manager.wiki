@@ -2,4 +2,15 @@ Welcome to the Relink-Mod-Manager wiki!
 
 # Index
 
-- [Getting Started With Modding]()
+- [Getting Started With Modding](https://github.com/Relink-Mod-Manager/Relink-Mod-Manager/wiki/Getting-Started)
+  - [Importing Mods](https://github.com/Relink-Mod-Manager/Relink-Mod-Manager/wiki/Mod-Importing)
+    - The process of adding Mods to the Mod Manager is called Importing.
+  - [Configuring A Mod Pack](https://github.com/Relink-Mod-Manager/Relink-Mod-Manager/wiki/Configuring-A-Mod-Pack)
+  - [Installing Mods](https://github.com/Relink-Mod-Manager/Relink-Mod-Manager/wiki/Install-and-Uninstall-Mods#Installing)
+    - Imported Mods are Installed into the Game only if they're Enabled in the Mod Manager.
+    - [Preview Effective Changes Before Installing Mods](https://github.com/Relink-Mod-Manager/Relink-Mod-Manager/wiki/Install-and-Uninstall-Mods#Previewing-Effective-Changes)
+  - [Uninstall Mods](https://github.com/Relink-Mod-Manager/Relink-Mod-Manager/wiki/Install-and-Uninstall-Mods#Uninstalling)
+    - All Mods are uninstalled regardless of what is Enabled in the Mod Manager.
+- [Creating A New Mod Pack](https://github.com/Relink-Mod-Manager/Relink-Mod-Manager/wiki/Create-Mod-Pack)
+  - [Edit An Existing Mod Pack](https://github.com/Relink-Mod-Manager/Relink-Mod-Manager/wiki/Edit-Mod-Pack)
+- [Converting A Mod Pack From Another Mod Manager To Relink Mod Manager]()
