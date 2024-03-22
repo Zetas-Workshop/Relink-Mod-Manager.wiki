@@ -1,3 +1,11 @@
+# Index
+
+- [Intro](#Intro)
+- [Game Executable Path](#Game-Executable-Path)
+- [Mod Archive Storage](#Mod-Archive-Storage)
+- [Interface Overview](#Interface-Overview)
+
+## Intro
 Like any new piece of software, the **Relink Mod Manager** has its own learning curve. However, it is designed to be straight forward and easy for all to use.
 
 When you first launch it, you will be presented with a **First Time Setup** prompt.
