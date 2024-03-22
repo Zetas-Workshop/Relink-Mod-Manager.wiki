@@ -114,3 +114,5 @@ Wait for the confirmation prompt that your Mod has been saved.
 ![image](https://github.com/Relink-Mod-Manager/Relink-Mod-Manager/assets/6924950/7a7a9754-8cf6-4749-b60a-51a7e37ae2be)
 
 You've now successfully created a Mod Pack that's ready for [importing](https://github.com/Relink-Mod-Manager/Relink-Mod-Manager/wiki/Mod-Importing) into the **Relink Mod Manager** and distribution to other users. If you ever need to make changes to the completed Mod Pack, you can follow along with the guide for [editing a Mod Pack](https://github.com/Relink-Mod-Manager/Relink-Mod-Manager/wiki/Edit-Mod-Pack).
+
+Additionally, you can check out the guide on [converting Mod Packs](https://github.com/Relink-Mod-Manager/Relink-Mod-Manager/wiki/Converting-Mod-Pack-To-Relink-Mod-Manager-Format) for other Mod Managers over to Relink Mod Manager Mod Pack versions. There's even a guided tutorial to show you step by step exactly how it's done!
