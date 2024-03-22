@@ -1,10 +1,19 @@
+# Index
+- [Intro](#Intro)
+- [Settings](#Settings)
+  - [Volatile Mods](#Volatile-Mods)
+    - [Restoring Game Files via Steam](#Restoring-Game-Files-via-Steam)
+- [Conflicts](#Conflicts)
+- [Metadata](#Metadata)
+
+## Intro
 Once you have a Mod Pack imported, you'll want to change its settings and most importantly, enable it for installation.
 
 Continuing from the last page on [Mod Importing](https://github.com/Relink-Mod-Manager/Relink-Mod-Manager/wiki/Mod-Importing) where we're using **Mute Sierokarte and Parrot** as our example Mod, let's look at the **Mod Details** panel.
 
 The top center of the panel puts the **Mod Name** on full display, with the author of the mod just below it. The right side shows the **Mod Version** number, and if the **Mod Author** includes it, a button to visit the website the Mod came from.
 
-Below that, there are three main tabs of importance. [**Settings**](#Settings), [**Conflicts**](#Conflictd), and [**Metadata**](#Metadata). Additional tabs may appear under certain circumstances such as **Description** which will display if a Mod contains a very long or multiline description about what it is.
+Below that, there are three main tabs of importance. [**Settings**](#Settings), [**Conflicts**](#Conflicts), and [**Metadata**](#Metadata). Additional tabs may appear under certain circumstances such as **Description** which will display if a Mod contains a very long or multiline description about what it is.
 
 ## Settings
 The first line of the **Settings** tab is often a description of what the Mod is. Below that however is what we're more interested in, the actual settings of the Mod itself.
@@ -29,7 +38,7 @@ If we hover over an option, this **Mod Author** was kind and set a description f
 Now that we know what the options do, we're going to be playing in English today so we'll turn off the Japanese option and finally Enable the Mod.
 
 > [!NOTE]
-> While we are changing an option before enabling the Mod, that is not required. You are free to change the overall Mod enabled status or the Mod Options in whatever order you'd like! Ultimately, no changes will be applied until you click the **Install Mods** button at the top.
+> While we are changing an option before enabling the Mod, that is not required. You are free to change the overall Mod enabled status or the Mod Options in whatever order you'd like! Ultimately, no changes will be applied until you click the [**Install Mods**](https://github.com/Relink-Mod-Manager/Relink-Mod-Manager/wiki/Install-and-Uninstall-Mods#installing) button at the top.
 
 ### Volatile Mods
 Once we've enabled this example Mod, something else popped up! A Warning!? When a Mod Pack has an option enabled in it that results in changing a file that exists in either the `/data/Sound/` or `/data/UI/` directory of the game install, this is considered to be what we call a **Volatile Mod**. While these Mods are completely fine to use, they do require slightly extra care when it comes to their file changes. If we just blindly installed the Mod and replaced our game files, we would have no way to get them back. This is because the game does not store a number of Sound and UI related files in the standard Data Packs. Instead, it keeps them as loose files sitting in these directories.
