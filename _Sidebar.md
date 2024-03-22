@@ -2,6 +2,7 @@
 - [[Getting Started]]
   - [[Mod Importing]]
   - [[Mod Removal]]
+  - [[Mod Updating]]
   - [[Configuring A Mod Pack]]
   - [[Installing Mods|Install and Uninstall Mods#Installing]]
     - [[Preview Effective Changes Before Installing Mods|Install and Uninstall Mods#Previewing-Effective-Changes]]
