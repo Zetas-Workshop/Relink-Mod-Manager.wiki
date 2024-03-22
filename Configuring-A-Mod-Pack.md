@@ -9,7 +9,7 @@
 ## Intro
 Once you have a Mod Pack imported, you'll want to change its settings and most importantly, enable it for installation.
 
-Continuing from the last page on [Mod Importing](https://github.com/Relink-Mod-Manager/Relink-Mod-Manager/wiki/Mod-Importing) where we're using **Mute Sierokarte and Parrot** as our example Mod, let's look at the **Mod Details** panel.
+Continuing from the last page on [Mod Importing](https://github.com/Zetas-Workshop/Relink-Mod-Manager/wiki/Mod-Importing) where we're using **Mute Sierokarte and Parrot** as our example Mod, let's look at the **Mod Details** panel.
 
 The top center of the panel puts the **Mod Name** on full display, with the author of the mod just below it. The right side shows the **Mod Version** number, and if the **Mod Author** includes it, a button to visit the website the Mod came from.
 
@@ -22,7 +22,7 @@ First up, we have the `Enabled` checkbox. This works as you might guess, if you 
 
 Just to the right of that we see `Priority`. This numeric setting controls the order of which Mods will be installed. A Mod with a **higher Priority** will be installed before a Mod with a **lower Priority**. This is important for when needing to sort out **Conflicts** between two or more enabled Mods. In general, leaving this at the default of `0` is perfectly acceptable. When multiple Mods have the same Priority the Mod Manager will install them based on the order they appear in the **Imported Mods** list.
 
-![image](https://github.com/Relink-Mod-Manager/Relink-Mod-Manager/assets/6924950/a0f8ab86-29f0-4905-afd8-1bedf2e7cc20)
+![image](https://github.com/Zetas-Workshop/Relink-Mod-Manager/assets/6924950/a0f8ab86-29f0-4905-afd8-1bedf2e7cc20)
 
 > [!NOTE]
 > Jump to our section on [dealing with Mod Conflicts](#Conflicts) if you need to sort those out.
@@ -33,17 +33,17 @@ In our example case, we see the Mod Author has created a Multi-Select Group name
 
 If we hover over an option, this **Mod Author** was kind and set a description for them telling us exactly what they do. And as expected, checking the English option will mute the English voice overs of Sierokarte and Parrot. And of course the Japanese option only then mutes the Japanese voice overs.
 
-![image](https://github.com/Relink-Mod-Manager/Relink-Mod-Manager/assets/6924950/2ed74e5e-2f6c-4518-b85d-c53c4053d9d9)
+![image](https://github.com/Zetas-Workshop/Relink-Mod-Manager/assets/6924950/2ed74e5e-2f6c-4518-b85d-c53c4053d9d9)
 
 Now that we know what the options do, we're going to be playing in English today so we'll turn off the Japanese option and finally Enable the Mod.
 
 > [!NOTE]
-> While we are changing an option before enabling the Mod, that is not required. You are free to change the overall Mod enabled status or the Mod Options in whatever order you'd like! Ultimately, no changes will be applied until you click the [**Install Mods**](https://github.com/Relink-Mod-Manager/Relink-Mod-Manager/wiki/Install-and-Uninstall-Mods#installing) button at the top.
+> While we are changing an option before enabling the Mod, that is not required. You are free to change the overall Mod enabled status or the Mod Options in whatever order you'd like! Ultimately, no changes will be applied until you click the [**Install Mods**](https://github.com/Zetas-Workshop/Relink-Mod-Manager/wiki/Install-and-Uninstall-Mods#installing) button at the top.
 
 ### Volatile Mods
 Once we've enabled this example Mod, something else popped up! A Warning!? When a Mod Pack has an option enabled in it that results in changing a file that exists in either the `/data/Sound/` or `/data/UI/` directory of the game install, this is considered to be what we call a **Volatile Mod**. While these Mods are completely fine to use, they do require slightly extra care when it comes to their file changes. If we just blindly installed the Mod and replaced our game files, we would have no way to get them back. This is because the game does not store a number of Sound and UI related files in the standard Data Packs. Instead, it keeps them as loose files sitting in these directories.
 
-![image](https://github.com/Relink-Mod-Manager/Relink-Mod-Manager/assets/6924950/bf132f8a-aefc-4158-a916-a1fcc311573d)
+![image](https://github.com/Zetas-Workshop/Relink-Mod-Manager/assets/6924950/bf132f8a-aefc-4158-a916-a1fcc311573d)
 
 Thankfully, **Relink Mod Manager** takes care of this for you. If you install a **Volatile Mod**, the original game files in the above folders will be automatically backed up for you and placed into a new directory in your game install named `data_volatile_backups`. Once you uninstall the Mod which replaced these files, they will be automatically restored back into your game install as if nothing ever happened. However, things don't always go as planned. In the event you run into an issue with the restoration process, you will be informed of what went wrong and _potentially_ need to solve it manually.
 
@@ -61,7 +61,7 @@ Within the **Conflicts** tab, you won't find much initially. In many cases you w
 
 When there are active **Mod Conflicts**, each Mod with a Conflict will be **colored Yellow** in the **Imported Mods** list to help clearly identify which Mods need their Conflicts resolved.
 
-![image](https://github.com/Relink-Mod-Manager/Relink-Mod-Manager/assets/6924950/1a995708-564c-44d5-bf69-5dc4eb88fe7c)
+![image](https://github.com/Zetas-Workshop/Relink-Mod-Manager/assets/6924950/1a995708-564c-44d5-bf69-5dc4eb88fe7c)
 
 > [!NOTE]
 > The first Mod shown is always the currently selected Mod and is colored light blue to help indicate that. It will always be shown even when there are no Conflicts with other Mods.
@@ -75,5 +75,5 @@ Resolving these comes down to changing the **Mod Priority** which the Conflicts 
 ## Metadata
 When viewing the **Metadata** tab, we get the chance to see where the Mod Pack has been stored on the machine in addition to exactly how the Mod Pack is setup and the files included in it. This can be a great way to see and understand what files each option is changing under the hood and for **Mod Authors**, the ability to help debug potential issues with their Mod Packs.
 
-![image](https://github.com/Relink-Mod-Manager/Relink-Mod-Manager/assets/6924950/026761a4-2e02-4c3d-97df-bf51fd12b5d4)
+![image](https://github.com/Zetas-Workshop/Relink-Mod-Manager/assets/6924950/026761a4-2e02-4c3d-97df-bf51fd12b5d4)
 
