@@ -5,6 +5,7 @@ Welcome to the Relink-Mod-Manager wiki!
 - [Getting Started With Modding](https://github.com/Zetas-Workshop/Relink-Mod-Manager/wiki/Getting-Started)
   - [Importing Mods](https://github.com/Zetas-Workshop/Relink-Mod-Manager/wiki/Mod-Importing)
     - The process of adding Mods to the Mod Manager is called Importing.
+    - [Importing existing Reloaded II Mods](https://github.com/Zetas-Workshop/Relink-Mod-Manager/wiki/Importing-Reloaded-II-Mod-Packs) has slightly different steps to follow.
   - [Removing Mods](https://github.com/Zetas-Workshop/Relink-Mod-Manager/wiki/Mod-Removal)
   - [Updating Mods](https://github.com/Zetas-Workshop/Relink-Mod-Manager/wiki/Mod-Updating)
   - [Configuring A Mod Pack](https://github.com/Zetas-Workshop/Relink-Mod-Manager/wiki/Configuring-A-Mod-Pack)
