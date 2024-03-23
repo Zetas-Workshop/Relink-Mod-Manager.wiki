@@ -11,6 +11,9 @@ In order to prevent needing to [manually convert](https://github.com/Zetas-Works
 > [!IMPORTANT]
 > This page is specifically only for importing **Reloaded II Mods**, if you have a Mod Pack already made for **Relink Mod Manager** please follow the normal [importing Mods guide](https://github.com/Zetas-Workshop/Relink-Mod-Manager/wiki/Mod-Importing)!
 
+> [!WARNING]
+> If you are moving over from **Reloaded II** please disable/uninstall all of your mods within there first. Attempting to install mods from two different Mod Managers at the same time is likely to cause problems.
+
 ## Preparing Original Reloaded II Mod Pack
 Just like you are used to with **Reloaded II Mods**, extract your downloaded Mod Pack Archive file to somewhere on your PC if you haven't already. If you're looking to bring over your already used **Reloaded II Mods**, your existing Reloaded II `Mods` folder will work as-is and you can move onto the next step!
 
