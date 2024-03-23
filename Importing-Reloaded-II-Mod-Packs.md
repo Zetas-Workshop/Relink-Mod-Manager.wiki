@@ -36,4 +36,9 @@ Once the process completes, your **Reloaded II Mod** will now have been imported
 ### Additional Details
 To support importing **Reloaded II Mods**, the **Relink Mod Manager** will _temporarily_ copy them into a sub-folder named `ReloadedUpgrades` in your **Mod Archive Storage**. This is done so the **Relink Mod Manager** can automatically create a brand new Mod Pack ZIP Archive based on the original files that gets imported and copied into your **Mod Archive Storage** once it's complete.
 
-Afterwards, you are free to delete your original extracted **Reloaded II Mod** if you wish. The new ZIP Archive in your Relink **Mod Archive Storage** is what will be used going forward. It can even be used for distribution to other users. However, it is very strongly recommended that you follow the guide on how to [manually convert a Reloaded II Mod](https://github.com/Zetas-Workshop/Relink-Mod-Manager/wiki/Converting-Mod-Pack-To-Relink-Mod-Manager-Format) over to Relink Mod Manager's Mod Pack format to enable more options for your Mod users! It's not that much more work, really!
+Mods imported via this method will have a note (`[Auto-Upgraded Reloaded II Mod]`) added to the start of the Mod's description indicating it was automatically upgraded to a proper **Relink Mod Manager** Mod Pack.
+
+![image](https://github.com/Zetas-Workshop/Relink-Mod-Manager/assets/6924950/2f112d76-5085-45f5-91ab-5154f1671dda)
+
+
+Afterwards, you are free to delete your original extracted **Reloaded II Mod** if you wish. The new ZIP Archive in your Relink **Mod Archive Storage** is what will be used going forward. It can even be used for distribution to other users. However, it is very strongly recommended that you follow the guide on how to [manually convert a Reloaded II Mod](https://github.com/Zetas-Workshop/Relink-Mod-Manager/wiki/Converting-Mod-Pack-To-Relink-Mod-Manager-Format) over to **Relink Mod Manager's Mod Pack** format to enable more options for your Mod users! It's not that much more work, really!
