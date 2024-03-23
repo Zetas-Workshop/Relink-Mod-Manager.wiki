@@ -1,6 +1,7 @@
 - [[Home]]
 - [[Getting Started]]
   - [[Mod Importing]]
+    - [[Importing Reloaded II Mod Packs]]
   - [[Mod Removal]]
   - [[Mod Updating]]
   - [[Configuring A Mod Pack]]
