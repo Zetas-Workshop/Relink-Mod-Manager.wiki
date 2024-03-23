@@ -7,6 +7,9 @@ Download a Mod Pack if you don't already have one to use. We recommend checking 
 > [!NOTE]
 > The version of this Mod Pack being used at the time of creating this guide was downloaded from Nexus Mods and [converted to work with Relink Mod Manager](). Check out the guide on how to convert Mod Packs if you want to start converting your own from existing Mod Packs.
 
+> [!WARNING]
+> These steps are for specifically importing a **Relink Mod Manager Mod Pack**. If you want to import a **Reloaded II Mod**, [check out this page](https://github.com/Zetas-Workshop/Relink-Mod-Manager/wiki/Importing-Reloaded-II-Mod-Packs). However, reading through the below steps is still very useful information!
+
 1. Click the **Import Mod** (Green Plus) button at the bottom of the **Imported Mods** panel on the left.
    - You can also find an **Import Mods** option in the **File** menu
 
