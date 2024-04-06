@@ -111,6 +111,9 @@ Every **Game File Path** should start with `data\` to have the file end up in th
 >
 > For example, if we wanted to replace the Japanese voice over in the game with the English one using the above screenshot, we only need to set the **Game File Path** value to `data/sound/Japanese/vo_np0200_m.bnk`
 
+> [!NOTE]
+> To aid **Mod Authors** in rapid iteration testing, if your **Mod File Path** ends with `.json` but your **Game File Path** ends with `.msg`, the Mod Manager will automatically convert the JSON file into MSG (MessagePack file) during the mod install step. Though, it is still strongly recommended to do this conversion from `json` to `msg` prior to including it in your Mod Pack to ensure you've correctly created the file that will be loaded by the game.
+
 Once you've finished setting your bindings, you can close the window. As the window text will note, all changes you make are immediately saved and applied. You can reopen this window at any point in the future to make further adjustments.
 
 ## Saving Mod Pack To File
